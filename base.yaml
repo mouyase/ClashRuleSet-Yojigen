@@ -45,6 +45,8 @@ dns:
     - geosite:private
     - geosite:connectivity-check
     - geosite:category-ntp
+    # 内网 DNS 对 api.seaart.ai 有特殊处理，必须返回真实 IP，不能进入 fake-ip
+    - api.seaart.ai
     - "+.lan"
     - "+.local"
     - "*.msftconnecttest.com"
@@ -98,6 +100,9 @@ dns:
     "geosite:cn,private":
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
+    # api.seaart.ai 走内网 DNS 做特殊解析，返回真实 IP 后由 ModifyChinaList 规则直连
+    "+.api.seaart.ai":
+      - system
     "geosite:apple":
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
