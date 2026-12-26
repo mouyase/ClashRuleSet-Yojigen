@@ -23,16 +23,16 @@ DOMAIN-SUFFIX,test-ipv6.com
 DOMAIN-SUFFIX,wifi.com
 
 # SeaArt
-DOMAIN-REGEX,.*\.seaart\.dev
-DOMAIN-REGEX,.*\.api\.seaart\.ai
-DOMAIN-REGEX,.*\.haiyiai\.tech
-DOMAIN-REGEX,.*\.vtrix\.ai
-DOMAIN-REGEX,.*\.saconsole\.com
+DOMAIN-SUFFIX,seaart.dev
+DOMAIN-SUFFIX,api.seaart.ai
+DOMAIN-SUFFIX,haiyiai.tech
+DOMAIN-SUFFIX,vtrix.ai
+DOMAIN-SUFFIX,saconsole.com
 DOMAIN-SUFFIX,vtrix.ai
 DOMAIN-SUFFIX,saconsole.com
 
 # StarUnion
-DOMAIN-REGEX,.*\.staruniongame\.com
+DOMAIN-REGEX,staruniongame.com
 
 IP-CIDR,172.16.0.0/16
 IP-CIDR,10.185.0.0/16
