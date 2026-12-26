@@ -24,6 +24,7 @@ DOMAIN-SUFFIX,wifi.com
 
 # SeaArt
 DOMAIN-REGEX,.*\.seaart\.dev
+DOMAIN-REGEX,.*\.api\.seaart\.ai
 DOMAIN-REGEX,.*\.haiyiai\.tech
 DOMAIN-REGEX,.*\.vtrix\.ai
 DOMAIN-REGEX,.*\.saconsole\.com
