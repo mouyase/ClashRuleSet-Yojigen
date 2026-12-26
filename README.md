@@ -6,14 +6,14 @@ Clash / Mihomo 规则集与订阅转换配置，由 GitHub Pages 托管。
 
 | 用途 | URL |
 | --- | --- |
-| 订阅转换配置 | `https://rules.yojigen.eu.org/config.ini` |
-| Clash 基础模板 | `https://rules.yojigen.eu.org/base.yaml` |
-| 规则集 | `https://rules.yojigen.eu.org/rules/<name>.list` |
+| 订阅转换配置 | `https://rules.128512.xyz/config.ini` |
+| Clash 基础模板 | `https://rules.128512.xyz/base.yaml` |
+| 规则集 | `https://rules.128512.xyz/rules/<name>.list` |
 
 ## 用法
 
 ```
-http://127.0.0.1:25500/sub?target=clash&config=https%3A%2F%2Frules.yojigen.eu.org%2Fconfig.ini
+http://127.0.0.1:25500/sub?target=clash&config=https%3A%2F%2Frules.128512.xyz%2Fconfig.ini
 ```
 
 ## 目录结构
