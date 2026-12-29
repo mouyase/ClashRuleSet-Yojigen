@@ -23,7 +23,7 @@ http://127.0.0.1:25500/sub?target=clash&config=https%3A%2F%2Frules.128512.xyz%2F
 ├── CNAME              # GitHub Pages 自定义域名
 ├── config.ini         # 订阅转换配置
 ├── base.yaml          # Clash 基础模板（DNS + TUN）
-└── rules/             # 35 个规则集，17921 条规则
+└── rules/             # 35 个规则集，18271 条规则
 ```
 
 ## 规则集来源
