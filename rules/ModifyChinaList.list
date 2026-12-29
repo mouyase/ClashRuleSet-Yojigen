@@ -26,6 +26,7 @@ DOMAIN-SUFFIX,wifi.com
 DOMAIN-SUFFIX,seaart.dev
 # 例外：更具体的 api.seaart.ai 必须直连；ModifyChinaList 在 config.ini 中排在 ModifyBlackList 之前
 DOMAIN-SUFFIX,api.seaart.ai
+DOMAIN-SUFFIX,api.seawork.ai
 DOMAIN-SUFFIX,haiyiai.tech
 DOMAIN-SUFFIX,vtrix.ai
 DOMAIN-SUFFIX,saconsole.com
