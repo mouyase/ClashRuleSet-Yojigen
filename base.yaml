@@ -25,7 +25,7 @@ sniffer:
   skip-domain:
     - "+.push.apple.com"
     - "+.apple.com"
-    - Mijia Cloud
+    - "Mijia Cloud"
 
 dns:
   enable: true
@@ -42,67 +42,85 @@ dns:
   fake-ip-ttl: 1
   fake-ip-filter-mode: blacklist
   fake-ip-filter:
-    - geosite:private
-    - geosite:connectivity-check
-    - geosite:category-ntp
-    # 内网 DNS 对 api.seaart.ai 有特殊处理，必须返回真实 IP，不能进入 fake-ip
-    - api.seaart.ai
+    - "geosite:private"
+    - "geosite:connectivity-check"
+    - "geosite:category-ntp"
     - "+.lan"
     - "+.local"
     - "*.msftconnecttest.com"
     - "*.msftncsi.com"
     - "*.localhost"
-    - localhost.ptlogin2.qq.com
-    - stun.*.*
-    - stun.*.*.*
+    - "localhost.ptlogin2.qq.com"
+    - "stun.*.*"
+    - "stun.*.*.*"
     - "*.*.*.srv.nintendo.net"
     - "*.*.stun.playstation.net"
-    - xbox.*.*.microsoft.com
+    - "xbox.*.*.microsoft.com"
     - "*.*.xboxlive.com"
-    - speedtest.cros.wr.pvp.net
+    - "speedtest.cros.wr.pvp.net"
     - "*.ipv6.microsoft.com"
-    - time.windows.com
-    - time.nist.gov
-    - time.apple.com
+    - "time.windows.com"
+    - "time.nist.gov"
+    - "time.apple.com"
     - "*.time.edu.cn"
-    - pool.ntp.org
-    - ntp.ubuntu.com
+    - "pool.ntp.org"
+    - "ntp.ubuntu.com"
     - "*.ntp.org.cn"
     - "*.openwrt.pool.ntp.org"
-    - music.163.com
+    - "music.163.com"
     - "*.music.163.com"
     - "*.126.net"
-    - musicapi.taihe.com
-    - music.taihe.com
-    - songsearch.kugou.com
-    - trackercdn.kugou.com
+    - "musicapi.taihe.com"
+    - "music.taihe.com"
+    - "songsearch.kugou.com"
+    - "trackercdn.kugou.com"
     - "*.kuwo.cn"
-    - api-jooxtt.sanook.com
-    - api.joox.com
-    - joox.com
-    - y.qq.com
+    - "api-jooxtt.sanook.com"
+    - "api.joox.com"
+    - "joox.com"
+    - "y.qq.com"
     - "*.y.qq.com"
-    - streamoc.music.tc.qq.com
-    - mobileoc.music.tc.qq.com
-    - isure.stream.qqmusic.qq.com
-    - dl.stream.qqmusic.qq.com
-    - aqqmusic.tc.qq.com
-    - amobile.music.tc.qq.com
+    - "streamoc.music.tc.qq.com"
+    - "mobileoc.music.tc.qq.com"
+    - "isure.stream.qqmusic.qq.com"
+    - "dl.stream.qqmusic.qq.com"
+    - "aqqmusic.tc.qq.com"
+    - "amobile.music.tc.qq.com"
     - "*.xiami.com"
     - "*.music.migu.cn"
-    - music.migu.cn
+    - "music.migu.cn"
+    # 路由到 🎯 全球直连 的规则集：不做 fake-ip，返回真实 IP
+    - "rule-set:ModifyChinaList (Domain)"
+    - "rule-set:LocalAreaNetwork (Domain)"
+    - "rule-set:UnBan (Domain)"
+    - "rule-set:GoogleCN (Domain)"
+    - "rule-set:SteamCN (Domain)"
+    - "rule-set:ChinaDomain (Domain)"
+    - "rule-set:Download (Domain)"
   default-nameserver:
     - 223.5.5.5
     - 119.29.29.29
     - 180.76.76.76
     - system
   nameserver-policy:
+    # 上述路由到 🎯 全球直连 的规则集统一用系统（内网）DNS 解析
+    "rule-set:ModifyChinaList (Domain)":
+      - system
+    "rule-set:LocalAreaNetwork (Domain)":
+      - system
+    "rule-set:UnBan (Domain)":
+      - system
+    "rule-set:GoogleCN (Domain)":
+      - system
+    "rule-set:SteamCN (Domain)":
+      - system
+    "rule-set:ChinaDomain (Domain)":
+      - system
+    "rule-set:Download (Domain)":
+      - system
     "geosite:cn,private":
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
-    # api.seaart.ai 走内网 DNS 做特殊解析，返回真实 IP 后由 ModifyChinaList 规则直连
-    "+.api.seaart.ai":
-      - system
     "geosite:apple":
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
